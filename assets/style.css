@@ -99,8 +99,10 @@ h1 span { font-size: 1rem; color: var(--meta); font-weight: 400; letter-spacing:
 .chair-roles strong { font-weight: 550; }
 .activity-grid, .industry-grid { display: grid; gap: 20px; }
 .activity { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; align-items: start; }
-.activity > img { width: 100%; height: auto; aspect-ratio: 1.56; object-fit: cover; border-radius: 2px; }
-.activity-grid .activity:first-child > img { object-position: 60% 36%; }
+.activity-photos { display: grid; gap: 8px; min-width: 0; }
+.activity-photos a { cursor: zoom-in; }
+.activity-photos img { width: 100%; height: auto; aspect-ratio: 1.56; object-fit: cover; border-radius: 2px; }
+#wlf-2026 .activity-photos img { object-position: 60% 36%; }
 .talk-slide { grid-column: 1 / -1; min-width: 0; }
 .talk-slide a { display: block; cursor: zoom-in; }
 .talk-slide img { width: 100%; height: auto; border: 1px solid var(--rule); }
